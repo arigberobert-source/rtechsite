@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RTECH COMPUTER</title>
+
+<style>
+body{font-family:Arial,Helvetica,sans-serif;margin:0;background:#f4f6f9;color:#222}
+header{background:#0b3d91;color:white;padding:45px;text-align:center}
+header h1{margin:0;font-size:44px;letter-spacing:1px}
+header p{margin-top:8px}
+
+nav{background:#111;padding:12px;text-align:center}
+nav a{color:white;margin:0 14px;text-decoration:none;font-weight:bold}
+nav a:hover{color:#ff7a00}
+
+.hero{background:white;padding:60px;text-align:center}
+.hero h2{font-size:36px;color:#ff6a00;margin-bottom:10px}
+
+.section{padding:60px 20px;text-align:center}
+
+.grid{display:flex;flex-wrap:wrap;justify-content:center;gap:25px}
+
+.card{background:white;padding:25px;border-radius:12px;width:260px;box-shadow:0 6px 18px rgba(0,0,0,0.1)}
+.card h3{margin-top:0;color:#0b3d91}
+
+.price-box{background:#111;color:white;padding:30px;border-radius:10px;display:inline-block;margin-top:20px}
+
+.form-box{max-width:500px;margin:auto;background:white;padding:25px;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,0.1)}
+.form-box input,.form-box textarea{
+width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:6px
+}
+.form-box button{background:#0b3d91;color:white;padding:12px;border:none;border-radius:6px;font-size:16px}
+
+.contact{background:#0b3d91;color:white;padding:60px;text-align:center}
+.phone{font-size:22px;margin:10px}
+
+.whatsapp{display:inline-block;background:#25D366;color:white;padding:15px 28px;border-radius:6px;text-decoration:none;margin-top:20px;font-weight:bold}
+
+.testimonial{background:white;padding:20px;border-radius:10px;width:280px;box-shadow:0 5px 15px rgba(0,0,0,0.1)}
+
+.map{margin-top:30px}
+
+footer{background:black;color:white;text-align:center;padding:20px}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>RTECH COMPUTER</h1>
+<p>Crypto Exchange • Computer Engineering • Installation • Sales</p>
+</header>
+
+<nav>
+<a href="#crypto">Crypto</a>
+<a href="#giftcards">Gift Cards</a>
+<a href="#engineering">Engineering</a>
+<a href="#installation">Installation</a>
+<a href="#sales">Sales</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+<h2>We Buy Bitcoin & Gift Cards Instantly</h2>
+<p>Fast Payment • Trusted Service • Best Rates</p>
+
+<div class="price-box">
+<h3>Live Bitcoin Price</h3>
+<p id="btcPrice">Loading...</p>
+</div>
+
+</section>
+
+<section id="crypto" class="section">
+<h2>Bitcoin Services</h2>
+<div class="grid">
+<div class="card"><h3>Sell Bitcoin</h3><p>We buy BTC and pay instantly.</p></div>
+<div class="card"><h3>Wallet Setup</h3><p>Help setting up crypto wallets.</p></div>
+<div class="card"><h3>Crypto Support</h3><p>Guidance on crypto transactions.</p></div>
+</div>
+</section>
+
+<section id="giftcards" class="section">
+<h2>Gift Card Exchange</h2>
+<div class="grid">
+<div class="card"><h3>Amazon Cards</h3><p>Sell Amazon gift cards at good rates.</p></div>
+<div class="card"><h3>Apple & Google</h3><p>Apple and Google Play cards accepted.</p></div>
+<div class="card"><h3>Other Cards</h3><p>Steam, Visa, Walmart and more.</p></div>
+</div>
+</section>
+
+<section id="engineering" class="section">
+<h2>Computer Engineering Services</h2>
+<div class="grid">
+<div class="card"><h3>Computer Repair</h3><p>Laptop and desktop troubleshooting.</p></div>
+<div class="card"><h3>Software Installation</h3><p>Windows, drivers and programs setup.</p></div>
+<div class="card"><h3>Virus Removal</h3><p>System cleaning and optimization.</p></div>
+</div>
+</section>
+
+<section id="installation" class="section">
+<h2>Installation Services</h2>
+<div class="grid">
+<div class="card"><h3>CCTV Installation</h3><p>Security camera setup for homes and offices.</p></div>
+<div class="card"><h3>Networking</h3><p>Router and office network installation.</p></div>
+<div class="card"><h3>Office Setup</h3><p>Complete computer systems setup.</p></div>
+</div>
+</section>
+
+<section id="sales" class="section">
+<h2>Computer Sales</h2>
+<div class="grid">
+<div class="card"><h3>Laptops</h3><p>Affordable laptops for students and business.</p></div>
+<div class="card"><h3>Desktop Computers</h3><p>Custom desktop systems.</p></div>
+<div class="card"><h3>Accessories</h3><p>Printers, keyboards, mouse, components.</p></div>
+</div>
+</section>
+
+<section class="section">
+<h2>Gift Card Rate Calculator</h2>
+
+<div class="form-box">
+<input type="number" id="cardAmount" placeholder="Enter Gift Card Amount ($)">
+<input type="number" id="rate" placeholder="Enter Your Rate (e.g. 750 per $100)">
+<button onclick="calcRate()">Calculate Payout</button>
+<p id="result"></p>
+</div>
+
+</section>
+
+<section class="section">
+<h2>Customer Testimonials</h2>
+<div class="grid">
+<div class="testimonial">"Fast payment for my Bitcoin. Trusted service."</div>
+<div class="testimonial">"They repaired my laptop quickly."</div>
+<div class="testimonial">"Best place to sell gift cards."</div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2>Contact RTECH COMPUTER</h2>
+
+<div class="phone">📞 08076884679</div>
+<div class="phone">📞 08077515824</div>
+
+<a class="whatsapp" href="https://wa.me/2348076884679">Chat on WhatsApp</a>
+
+<div class="map">
+<iframe src="https://maps.google.com/maps?q=lagos&t=&z=13&ie=UTF8&iwloc=&output=embed" width="90%" height="300" style="border:0"></iframe>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 RTECH COMPUTER - All Rights Reserved</p>
+</footer>
+
+<script>
+async function loadBTC(){
+let r = await fetch('https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd');
+let d = await r.json();
+document.getElementById('btcPrice').innerText = "$" + d.bitcoin.usd;
+}
+
+loadBTC();
+function calcRate(){
+let amt=document.getElementById('cardAmount').value;
+let rate=document.getElementById('rate').value;
+if(!amt||!rate){document.getElementById('result').innerText='Enter amount and rate';return}
+let payout=(amt/100)*rate;
+document.getElementById('result').innerText='Customer gets: ₦'+payout.toFixed(2);
+}
+
+</script>
+
+</body>
+</html>
